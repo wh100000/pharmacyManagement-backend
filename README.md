@@ -1,2 +1,2 @@
-# pharmacyManagement-frontend
-药房管理项目，前端
+# pharmacyManagement-backend
+药房管理项目，后端
